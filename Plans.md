@@ -12,6 +12,7 @@
 
 * I want the config to be simple
 * I want it to have entries for each kind of effect for example
+* Make sure you remove and do not include the resource pack download link anywhere in the plugin or config for legal reasons. However I encourage you to make an entry to allow an admin to put in their own resosurce pack link.
 
 ```yml
 # Something like this? Just a rough example I came up with
@@ -28,6 +29,9 @@ enabled-effects:
   # The client sees everything as a single world
   single-world: nether
 
+  # The client is offered a resource pack
+  resource-pack: <url>
+  resource-pack-sha1: <sha1>
    ....
 ```
 
